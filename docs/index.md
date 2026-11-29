@@ -9,7 +9,7 @@ Welcome to the Sapi3D documentation! This page serves as a navigation hub to all
 | **Getting Started** | [README.md](../README.md) | Quick start guide, tech stack, API overview |
 | **Architecture** | [architecture.md](./architecture.md) | System architecture diagrams and component overview |
 | **Database** | [DATABASE_IMPLEMENTATION.md](../DATABASE_IMPLEMENTATION.md) | Complete database schema and implementation details |
-| **Development Rules** | [.clinerules](../.clinerules) | Coding standards, best practices, and architecture principles |
+| **Development Rules** | [.claude/rules](../.claude/rules) | Coding standards, best practices, and architecture principles |
 | **API Reference** | [api-reference.md](./api-reference.md) | API endpoints summary and testing guide |
 | **Development Guide** | [development-guide.md](./development-guide.md) | Developer workflow and common commands |
 | **Features** | [features.md](./features.md) | Feature documentation with code pointers |
@@ -22,7 +22,7 @@ Welcome to the Sapi3D documentation! This page serves as a navigation hub to all
 
 ### Architecture & Design
 → See [architecture.md](./architecture.md) - Visual diagrams and component overview  
-→ See [.clinerules](../.clinerules) - Detailed architecture principles
+→ See [.claude/rules](../.claude/rules) - Detailed architecture principles
 
 ### Database Information
 → See [DATABASE_IMPLEMENTATION.md](../DATABASE_IMPLEMENTATION.md) - Complete database documentation  
@@ -35,7 +35,7 @@ Welcome to the Sapi3D documentation! This page serves as a navigation hub to all
 
 ### Development Workflow
 → See [development-guide.md](./development-guide.md) - Common workflows  
-→ See [.clinerules](../.clinerules) - Detailed guidelines and best practices
+→ See [.claude/rules](../.claude/rules) - Detailed guidelines and best practices
 
 ### Code Structure
 → See [features.md](./features.md) - Feature-to-code mapping  
@@ -70,7 +70,7 @@ This documentation follows a **pointer-based approach**:
 |----------|--------|--------------|
 | README.md | ✅ Complete | Current |
 | DATABASE_IMPLEMENTATION.md | ✅ Complete | Current |
-| .clinerules | ✅ Complete | Current |
+| .claude/rules | ✅ Complete | Current |
 | architecture.md | 🆕 New | 2025-12-31 |
 | api-reference.md | 🆕 New | 2025-12-31 |
 | development-guide.md | 🆕 New | 2025-12-31 |
