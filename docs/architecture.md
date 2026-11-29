@@ -2,7 +2,7 @@
 
 This document provides a visual overview of the Sapi3D system architecture.
 
-> **Note**: For detailed architecture principles and coding standards, see [.clinerules](../.clinerules)
+> **Note**: For detailed architecture principles and coding standards, see [.claude/rules](../.claude/rules)
 
 ## System Overview
 
@@ -101,7 +101,7 @@ The backend follows a strict layered architecture pattern:
 └─────────────────────────────────────────────────────────────┘
 ```
 
-> **Detailed Architecture Rules**: See [.clinerules](../.clinerules#backend-layered-architecture)
+> **Detailed Architecture Rules**: See [backend.md](../.claude/rules/backend.md)
 
 ## Directory Structure
 
@@ -329,7 +329,7 @@ frontend/src/
 - Consistent environments
 - Easy setup for new developers
 - Production-like development
-- See: [.clinerules](../.clinerules#docker-first-development)
+- See: [environment.md](../.claude/rules/environment.md)
 
 ### 5. Connection Pooling
 - 5 persistent connections
@@ -339,7 +339,7 @@ frontend/src/
 
 ## Related Documentation
 
-- **Architecture Principles**: [.clinerules](../.clinerules)
+- **Architecture Principles**: [.claude/rules](../.claude/rules)
 - **Database Details**: [DATABASE_IMPLEMENTATION.md](../DATABASE_IMPLEMENTATION.md)
 - **API Reference**: [api-reference.md](./api-reference.md)
 - **Development Guide**: [development-guide.md](./development-guide.md)

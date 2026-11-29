@@ -2,7 +2,7 @@
 
 Quick reference for common development workflows and commands.
 
-> **Detailed Guidelines**: See [.clinerules](../.clinerules) for comprehensive coding standards and best practices.
+> **Detailed Guidelines**: See [.claude/rules](../.claude/rules) for comprehensive coding standards and best practices.
 
 ## Quick Start
 
@@ -323,7 +323,7 @@ from app.core.database import get_db
 from backend.app.schemas.user import UserCreate
 ```
 
-> **Coding Standards**: See [.clinerules](../.clinerules#backend-development)
+> **Coding Standards**: See [backend.md](../.claude/rules/backend.md)
 
 ## Frontend Development
 
@@ -369,7 +369,7 @@ const response = await fetch('http://localhost:8000/users/', {
 const data = await response.json()
 ```
 
-> **Frontend Standards**: See [.clinerules](../.clinerules#frontend-development)
+> **Frontend Standards**: See [frontend.md](../.claude/rules/frontend.md)
 
 ## Testing
 
@@ -510,7 +510,7 @@ from core.security import hash_password
 hashed = hash_password(user_data.password)
 ```
 
-> **Troubleshooting**: See [.clinerules](../.clinerules#common-pitfalls--solutions)
+> **Troubleshooting**: See [environment.md](../.claude/rules/environment.md)
 
 ## Git Workflow
 
@@ -539,8 +539,6 @@ git commit -m "docs: Update API documentation for user endpoints"
 git commit -m "refactor: Improve error handling in user service"
 git commit -m "test: Add integration tests for user API"
 ```
-
-> **Git Workflow**: See [.clinerules](../.clinerules#git-workflow)
 
 ## Deployment
 
@@ -584,7 +582,7 @@ CORS_ORIGINS=["https://yourdomain.com"]
 - [API Reference](./api-reference.md)
 - [Features Documentation](./features.md)
 - [Database Schema](../DATABASE_IMPLEMENTATION.md)
-- [Coding Standards](../.clinerules)
+- [Coding Standards](../.claude/rules)
 
 ---
 
